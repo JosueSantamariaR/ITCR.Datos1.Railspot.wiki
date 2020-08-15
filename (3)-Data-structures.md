@@ -1,1 +1,3 @@
-**Grafos**
+**Graph** A graph is a set of objects called nodes or vertices, which can be joined (connected) by lines called edges.The implementation of a network consists of creating the stations that the company has and the connections between them, in order to obtain the routes
+
+**Lists** A list is an ordered collection of values.This data structure was implemented to make the insertions of the network nodes and to handle some data within the program
