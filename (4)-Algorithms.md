@@ -2,4 +2,4 @@
 
 **Connections algorithm** it consists of going through the dictionary that contains all the connections of the graph in such a way that all the connections of a certain point are searched that is required at the time of calling said method ([view](https://github.com/Santamix728/ITCR.Datos1.Railspot/blob/9f5a015b1bc2478d410106bf34fa8222225aa34c/BackEnd/src/Graph.py#L148))
 
-**Singleton algorithm** it consists of a design pattern that allows controlling the number of instances of the graph class so that there is only one instance ([view](https://github.com/Santamix728/ITCR.Datos1.Railspot/blob/9f5a015b1bc2478d410106bf34fa8222225aa34c/BackEnd/src/Graph.py#L96))
+**Singleton algorithm** it consists of a design pattern that allows controlling the number of instances of the graph class so that there is only one instance ([view](https://github.com/Santamix728/ITCR.Datos1.Railspot/blob/9f5a015b1bc2478d410106bf34fa8222225aa34c/BackEnd/src/Graph.py#L28))
